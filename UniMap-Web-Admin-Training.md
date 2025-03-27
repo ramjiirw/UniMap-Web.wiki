@@ -32,6 +32,9 @@ WFS Layer 1 [Copy URL]:  https://services.arcgis.com/doJRyeq5SBDVd0Ws/arcgis/res
 
 WFS Layer 2 [Copy URL]:  https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/National_Nature_Reserves_England/FeatureServer
 
+WFS Layer 3 [Copy URL]: 
+https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/SSSI_Impact_Risk_Zones_England/FeatureServer
+
 
 
 
