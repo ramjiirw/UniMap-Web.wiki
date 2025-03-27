@@ -35,6 +35,7 @@ WFS Layer 2 [Copy URL]:  https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/res
 WFS Layer 3 [Copy URL]: 
 https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/SSSI_Impact_Risk_Zones_England/FeatureServer
 
+WFS Layer 4 [Copy URL]: https://services.arcgis.com/doJRyeq5SBDVd0Ws/arcgis/rest/services/Policies_PEVI/FeatureServer
 
 
 
