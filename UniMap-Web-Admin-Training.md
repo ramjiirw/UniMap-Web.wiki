@@ -26,7 +26,7 @@ Download and store where they can be accessed
 
 ### URL's for Training
 
-HEX Colours: https://www.color-hex.com/  OR  https://redketchup.io/color-picker OR https://brandcolors.net/
+HEX Colours: https://www.color-hex.com/  OR  https://redketchup.io/color-picker
 <br><br>
 
 WFS Layer 1 [Copy URL]:  https://services.arcgis.com/doJRyeq5SBDVd0Ws/arcgis/rest/services/Policies_PEVI/FeatureServer
