@@ -13,6 +13,7 @@
 ## Course Items
 
 ### External Constraint Layer Files
+Download and store where they can be accessed
 
 [Neath_West_Ward.zip](https://github.com/user-attachments/files/19486976/Neath_West_Ward.zip)
 
