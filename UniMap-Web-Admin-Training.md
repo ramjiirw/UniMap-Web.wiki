@@ -21,6 +21,7 @@
 
 ### URL's for Training
 
+HEX Colours: https://www.color-hex.com/
 
 
 
